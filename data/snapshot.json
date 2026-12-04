@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-04T03:22:26.068415Z",
+  "built_at": "2026-12-04T10:17:48.200848Z",
   "groups": {
     "Indices": [
       {
@@ -692,12 +692,12 @@
       },
       {
         "ticker": "KCE",
-        "daily": -0.57,
+        "daily": -0.56,
         "intra": 1.69,
-        "5d": 2.28,
+        "5d": 2.29,
         "20d": -5.28,
         "atr_pct": 2.0,
-        "dist_sma50_atr": -0.17,
+        "dist_sma50_atr": -0.16,
         "rs": 95.0,
         "rs_chart": "data/charts/KCE.png",
         "long": [],
