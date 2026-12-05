@@ -1,7 +1,7 @@
 """
 Build dashboard data for static GitHub Pages deployment.
 Run from repo root: python scripts/build_data.py [--out-dir data]
-Outputs: data/snapshot.json, data/events.json, data/meta.json, data/charts/*.png
+Outputs: data/snapshot.json, data/events.json, data/meta.json, data/holdings.json, data/charts/*.png
 """
 from __future__ import print_function
 import argparse
@@ -336,9 +336,60 @@ def get_stock_data(ticker_symbol, charts_dir):
         return None
 
 
+# Tickers shown only in the viewer's "Indices+" tab (not in STOCK_GROUPS) - they still get a holdings popup
+HOLDINGS_EXTRA = ["UUP", "DVY", "HYG", "BSOL", "VUG", "VTV", "IWO", "IWN", "SPHB", "IWD", "FFTY"]
+
+
+def get_top_holdings(ticker_symbol, n=10):
+    """Top-n holdings of an ETF as [{symbol, name, weight(%)}], or None (stocks, commodity/crypto funds, errors)."""
+    try:
+        df = yf.Ticker(ticker_symbol).funds_data.top_holdings
+        if df is None or len(df) == 0:
+            return None
+        cols = {str(c).lower(): c for c in df.columns}
+        name_col = cols.get("name")
+        pct_col = next((c for k, c in cols.items() if "percent" in k or "weight" in k), None)
+        out = []
+        for sym, row in df.head(n).iterrows():
+            pct = row[pct_col] if pct_col is not None else None
+            name = row[name_col] if name_col is not None else ""
+            out.append({
+                "symbol": str(sym),
+                "name": "" if name is None or (isinstance(name, float) and np.isnan(name)) else str(name),
+                # yfinance returns a fraction (0.0712 = 7.12%); the viewer expects percent
+                "weight": None if pct is None or pd.isna(pct) else round(float(pct) * 100, 2),
+            })
+        return out or None
+    except Exception as e:
+        print("Holdings error", ticker_symbol, e)
+        return None
+
+
+def build_holdings(tickers, out_path):
+    """Write holdings.json; if a fetch fails, keep the previous run's entry so the popup never regresses."""
+    previous = {}
+    if os.path.exists(out_path):
+        try:
+            with open(out_path, encoding="utf-8") as f:
+                previous = json.load(f) or {}
+        except Exception:
+            previous = {}
+    result = {}
+    for i, t in enumerate(tickers):
+        print(f"  [holdings] {i+1}/{len(tickers)} {t}")
+        h = get_top_holdings(t) or previous.get(t)
+        if h:
+            result[t] = h
+        time.sleep(0.15)
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(result, f, ensure_ascii=False, indent=2)
+    return result
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--out-dir", default="data", help="Output directory (default: data)")
+    parser.add_argument("--skip-holdings", action="store_true", help="Do not refresh holdings.json")
     args = parser.parse_args()
     out_dir = args.out_dir
     charts_dir = os.path.join(out_dir, "charts")
@@ -398,6 +449,15 @@ def main():
         json.dump(events, f, ensure_ascii=False, indent=2)
     with open(meta_path, "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=2)
+
+    if not args.skip_holdings:
+        print("Fetching top-10 holdings...")
+        tickers = []
+        for ts in list(STOCK_GROUPS.values()) + [HOLDINGS_EXTRA]:
+            for t in ts:
+                if t not in tickers:
+                    tickers.append(t)
+        build_holdings(tickers, os.path.join(out_dir, "holdings.json"))
 
     print("Wrote", snapshot_path, events_path, meta_path, "and charts in", charts_dir)
 
