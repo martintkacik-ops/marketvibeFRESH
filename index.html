@@ -1688,6 +1688,7 @@ render();
         if (cr) Object.keys(RENAMES).forEach(function(o) { if (cr[o] && !cr[RENAMES[o]]) { cr[RENAMES[o]] = cr[o]; delete cr[o]; } });
         var by = {};
         Object.keys(g).forEach(function(k) { (g[k] || []).forEach(function(r) { if (r && r.ticker && !by[r.ticker]) by[r.ticker] = r; }); });
+      delete g['Indices+ extra'];
         var ordered = {};
         ordered['Indices+'] = IDXP.map(function(x) { if (!x) return { spacer: true }; return by[x[0]] || { ticker: x[0] }; });
         Object.keys(g).forEach(function(k) { if (k !== 'Indices+') ordered[k] = g[k]; });
