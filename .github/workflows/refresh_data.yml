@@ -1,14 +1,26 @@
-# Refresh dashboard data daily and commit so GitHub Pages serves updated JSON/charts.
+# Refresh dashboard data and commit it so GitHub Pages (deploy from main) serves it.
+#  - data.js      : Yahoo data for the header badge, tables, breadth, etc. (fetch_yf_v4.py) - every 30 min in market hours
+#  - data/ folder : Market Pulse JSON + charts (scripts/build_data.py)                      - once a day, as before
 name: Refresh dashboard data
 
 on:
   schedule:
-    - cron: '20 20 * * 1-5'
-  workflow_dispatch: # Allow manual run
+    - cron: '*/30 13-21 * * 1-5'   # every 30 min, Mon-Fri, ~9am-5:30pm Eastern -> data.js
+    - cron: '45 22 * * 1-5'        # one more run after the close -> data.js
+    - cron: '20 20 * * 1-5'        # your original daily run -> data.js + data/ (build_data.py)
+  workflow_dispatch:               # "Run workflow" button: runs everything
+
+permissions:
+  contents: write                  # needed so the robot can commit the refreshed files
+
+concurrency:
+  group: refresh-data              # never run two refreshes at once (avoids push conflicts)
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -24,16 +36,29 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+          pip install -r requirements_v2.txt
 
-      - name: Generate data
-        run: |
-          python scripts/build_data.py --out-dir data
+      # Writes data.js. If Yahoo returns nothing the script stops and the old data.js is kept.
+      - name: Download Yahoo data (writes data.js)
+        continue-on-error: true
+        run: python fetch_yf_v4.py index.html
+
+      # Only on the daily run (20:20 UTC) or when you press "Run workflow"
+      - name: Generate Market Pulse data (data/)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '20 20 * * 1-5'
+        run: python scripts/build_data.py --out-dir data
         env:
           TZ: UTC
 
-      - name: Commit and push data
+      - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --staged --quiet || (git commit -m "chore: refresh dashboard data [automated]" && git push)
+          git add data.js data/
+          if git diff --staged --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "chore: refresh dashboard data [automated]"
+            git pull --rebase
+            git push
+          fi
