@@ -2083,7 +2083,7 @@ render();
         if (!Array.isArray(list)) return [];
         return list.slice(0, 10).map(function(h) {
            if (Array.isArray(h)) return { s: h[0], n: h[1], w: h[2], d: h[3] };
-           return { s: h.symbol || h.ticker || h.s, n: h.name || h.n || '', w: h.weight != null ? h.weight : (h.pct != null ? h.pct : h.w) };
+           return { s: h.symbol || h.ticker || h.s, n: h.name || h.n || '', w: h.weight != null ? h.weight : (h.pct != null ? h.pct : h.w), d: h.day != null ? h.day : h.d };
         });
     }
     window.openHoldings = function(t) {
