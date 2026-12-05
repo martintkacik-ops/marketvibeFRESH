@@ -365,6 +365,27 @@ def get_top_holdings(ticker_symbol, n=10):
         return None
 
 
+def get_day_changes(symbols, chunk=100):
+    """{symbol: day % change (last close vs previous close)} for the symbols Yahoo resolves; others are left out."""
+    out = {}
+    symbols = sorted(set(str(s) for s in symbols if s))
+    for i in range(0, len(symbols), chunk):
+        part = symbols[i:i + chunk]
+        try:
+            df = yf.download(part, period="5d", interval="1d", auto_adjust=False, progress=False, threads=True)
+            close = df["Close"]
+            if isinstance(close, pd.Series):          # a single symbol comes back as a Series
+                close = close.to_frame(part[0])
+            for s in close.columns:
+                c = close[s].dropna()
+                if len(c) >= 2 and c.iloc[-2]:
+                    out[str(s)] = round(float((c.iloc[-1] / c.iloc[-2] - 1) * 100), 2)
+        except Exception as e:
+            print("Day-change error", part[:3], e)
+        time.sleep(0.5)
+    return out
+
+
 def build_holdings(tickers, out_path):
     """Write holdings.json; if a fetch fails, keep the previous run's entry so the popup never regresses."""
     previous = {}
@@ -381,6 +402,11 @@ def build_holdings(tickers, out_path):
         if h:
             result[t] = h
         time.sleep(0.15)
+    print("  [holdings] fetching day % change for holding symbols...")
+    days = get_day_changes([h["symbol"] for lst in result.values() for h in lst])
+    for lst in result.values():
+        for h in lst:
+            h["day"] = days.get(h["symbol"])
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
     return result
