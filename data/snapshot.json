@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-05T18:48:17.676034Z",
+  "built_at": "2026-12-05T20:15:09.901374Z",
   "groups": {
     "Indices": [
       {
@@ -142,7 +142,7 @@
         "20d": -0.67,
         "atr_pct": 1.8,
         "dist_sma50_atr": -1.9,
-        "rs": 57.0,
+        "rs": 20.0,
         "rs_chart": "data/charts/SPY.png",
         "long": [
           "SPXL",
@@ -942,7 +942,7 @@
         "20d": 22.48,
         "atr_pct": 3.6,
         "dist_sma50_atr": 2.87,
-        "rs": 95.0,
+        "rs": 100.0,
         "rs_chart": "data/charts/CIBR.png",
         "long": [],
         "short": [],
@@ -970,7 +970,7 @@
         "20d": 0.65,
         "atr_pct": 3.1,
         "dist_sma50_atr": -2.31,
-        "rs": 60.0,
+        "rs": 65.0,
         "rs_chart": "data/charts/ROBO.png",
         "long": [
           "UBOT"
@@ -1122,7 +1122,7 @@
         "20d": -6.83,
         "atr_pct": 2.0,
         "dist_sma50_atr": -2.21,
-        "rs": 90.0,
+        "rs": 85.0,
         "rs_chart": "data/charts/KBE.png",
         "long": [],
         "short": [],
@@ -1184,7 +1184,7 @@
         "20d": -7.66,
         "atr_pct": 2.1,
         "dist_sma50_atr": -2.62,
-        "rs": 65.0,
+        "rs": 60.0,
         "rs_chart": "data/charts/KRE.png",
         "long": [
           "DPST"
@@ -1266,7 +1266,7 @@
         "20d": -15.5,
         "atr_pct": 6.5,
         "dist_sma50_atr": -2.01,
-        "rs": 45.0,
+        "rs": 50.0,
         "rs_chart": "data/charts/MSOS.png",
         "long": [
           "MSOX"
@@ -1564,7 +1564,7 @@
         "20d": -6.01,
         "atr_pct": 3.0,
         "dist_sma50_atr": -1.76,
-        "rs": 95.0,
+        "rs": 90.0,
         "rs_chart": "data/charts/ICLN.png",
         "long": [],
         "short": [],
@@ -1850,7 +1850,7 @@
         "20d": 1.55,
         "atr_pct": 10.5,
         "dist_sma50_atr": -2.34,
-        "rs": 30.0,
+        "rs": 25.0,
         "rs_chart": "data/charts/WGMI.png",
         "long": [],
         "short": [],
@@ -2332,7 +2332,7 @@
         "20d": -10.49,
         "atr_pct": 1.6,
         "dist_sma50_atr": -4.21,
-        "rs": 60.0,
+        "rs": 55.0,
         "rs_chart": "data/charts/MCHI.png",
         "long": [],
         "short": [],
