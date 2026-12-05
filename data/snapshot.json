@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-05T14:51:55.303524Z",
+  "built_at": "2026-12-05T17:35:37.010774Z",
   "groups": {
     "Indices": [
       {
@@ -180,6 +180,162 @@
         "dist_sma50_atr": -0.81,
         "rs": 100.0,
         "rs_chart": "data/charts/DIA.png",
+        "long": [],
+        "short": [],
+        "abc": "C"
+      }
+    ],
+    "Indices+ extra": [
+      {
+        "ticker": "UUP",
+        "daily": -0.1,
+        "intra": 0.0,
+        "5d": 0.98,
+        "20d": 3.77,
+        "atr_pct": 0.4,
+        "dist_sma50_atr": 6.91,
+        "rs": 40.0,
+        "rs_chart": "data/charts/UUP.png",
+        "long": [],
+        "short": [],
+        "abc": "A"
+      },
+      {
+        "ticker": "DVY",
+        "daily": 0.33,
+        "intra": -0.51,
+        "5d": -0.58,
+        "20d": -0.01,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 1.13,
+        "rs": 100.0,
+        "rs_chart": "data/charts/DVY.png",
+        "long": [],
+        "short": [],
+        "abc": "A"
+      },
+      {
+        "ticker": "HYG",
+        "daily": 0.03,
+        "intra": 0.07,
+        "5d": -0.34,
+        "20d": -1.2,
+        "atr_pct": 0.4,
+        "dist_sma50_atr": -1.45,
+        "rs": 100.0,
+        "rs_chart": "data/charts/HYG.png",
+        "long": [],
+        "short": [],
+        "abc": "C"
+      },
+      {
+        "ticker": "BSOL",
+        "daily": -8.86,
+        "intra": -5.26,
+        "5d": -13.69,
+        "20d": -30.43,
+        "atr_pct": 7.4,
+        "dist_sma50_atr": -4.55,
+        "rs": 0.0,
+        "rs_chart": "data/charts/BSOL.png",
+        "long": [],
+        "short": [],
+        "abc": "C"
+      },
+      {
+        "ticker": "VUG",
+        "daily": -2.63,
+        "intra": -1.11,
+        "5d": -0.33,
+        "20d": -1.19,
+        "atr_pct": 2.7,
+        "dist_sma50_atr": -2.45,
+        "rs": 0.0,
+        "rs_chart": "data/charts/VUG.png",
+        "long": [],
+        "short": [],
+        "abc": "C"
+      },
+      {
+        "ticker": "VTV",
+        "daily": 0.0,
+        "intra": -0.5,
+        "5d": 0.74,
+        "20d": 0.7,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 0.78,
+        "rs": 100.0,
+        "rs_chart": "data/charts/VTV.png",
+        "long": [],
+        "short": [],
+        "abc": "A"
+      },
+      {
+        "ticker": "IWO",
+        "daily": -0.4,
+        "intra": -0.23,
+        "5d": 2.4,
+        "20d": 5.18,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": 0.62,
+        "rs": 100.0,
+        "rs_chart": "data/charts/IWO.png",
+        "long": [],
+        "short": [],
+        "abc": "B"
+      },
+      {
+        "ticker": "IWN",
+        "daily": -0.12,
+        "intra": -0.52,
+        "5d": -0.77,
+        "20d": -1.58,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": -0.91,
+        "rs": 100.0,
+        "rs_chart": "data/charts/IWN.png",
+        "long": [],
+        "short": [],
+        "abc": "C"
+      },
+      {
+        "ticker": "SPHB",
+        "daily": -3.66,
+        "intra": -0.93,
+        "5d": 4.29,
+        "20d": 5.15,
+        "atr_pct": 4.2,
+        "dist_sma50_atr": -1.27,
+        "rs": 35.0,
+        "rs_chart": "data/charts/SPHB.png",
+        "long": [],
+        "short": [],
+        "abc": "C"
+      },
+      {
+        "ticker": "IWD",
+        "daily": -0.21,
+        "intra": -0.57,
+        "5d": -0.27,
+        "20d": -0.43,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 0.35,
+        "rs": 100.0,
+        "rs_chart": "data/charts/IWD.png",
+        "long": [],
+        "short": [],
+        "abc": "B"
+      },
+      {
+        "ticker": "FFTY",
+        "daily": 1.17,
+        "intra": 0.23,
+        "5d": 3.38,
+        "20d": 4.77,
+        "atr_pct": 2.0,
+        "dist_sma50_atr": -2.31,
+        "rs": 100.0,
+        "rs_chart": "data/charts/FFTY.png",
         "long": [],
         "short": [],
         "abc": "C"
@@ -2201,6 +2357,24 @@
       "20d": [
         -35.97,
         2.88
+      ]
+    },
+    "Indices+ extra": {
+      "daily": [
+        -8.86,
+        1.17
+      ],
+      "intra": [
+        -5.26,
+        0.23
+      ],
+      "5d": [
+        -13.69,
+        4.29
+      ],
+      "20d": [
+        -30.43,
+        5.18
       ]
     },
     "S&P Style ETFs": {
