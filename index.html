@@ -2099,7 +2099,7 @@ render();
                 body.innerHTML = '<div class="vw-holdmsg">No holdings data for ' + escapeHtml(t) + ' yet.</div>';
                 return;
             }
-            var h = '<table class="vw-holdtbl"><thead><tr><th>#</th><th>Symbol</th><th>Name</th><th>Weight</th></tr></thead><tbody>';
+                        var h = '<table class="vw-holdtbl"><thead><tr><th>#</th><th>Symbol</th><th>Name</th><th>Weight</th><th>Day %</th></tr></thead><tbody>';
             items.forEach(function(it, i) {
                 var w = it.w != null && it.w !== '' ? (isNaN(+it.w) ? escapeHtml(it.w) : (+it.w).toFixed(2) + '%') : '';
                 h += '<tr><td>' + (i + 1) + '</td><td>' + escapeHtml(it.s) + '</td><td>' + escapeHtml(it.n) + '</td><td>' + w + '</td></tr>';
