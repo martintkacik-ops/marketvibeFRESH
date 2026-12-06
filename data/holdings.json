@@ -4664,7 +4664,7 @@
       "symbol": "RIO.AX",
       "name": "Rio Tinto Ltd",
       "weight": 4.34,
-      "day": 0.78
+      "day": 1.39
     },
     {
       "symbol": "TS",
@@ -5092,7 +5092,7 @@
       "symbol": "NST.AX",
       "name": "Northern Star Resources Ltd",
       "weight": 2.98,
-      "day": 2.4
+      "day": 3.14
     },
     {
       "symbol": "RGLD",
@@ -6386,7 +6386,7 @@
       "symbol": "LYC.AX",
       "name": "Lynas Rare Earths Ltd",
       "weight": 8.08,
-      "day": 0.83
+      "day": 0.62
     },
     {
       "symbol": "600111.SS",
@@ -6404,7 +6404,7 @@
       "symbol": "PLS.AX",
       "name": "PLS Group Ltd",
       "weight": 5.59,
-      "day": 0.37
+      "day": -0.37
     },
     {
       "symbol": "601958.SS",
@@ -6422,7 +6422,7 @@
       "symbol": "ILU.AX",
       "name": "Iluka Resources Ltd",
       "weight": 4.6,
-      "day": 1.0
+      "day": 0.33
     },
     {
       "symbol": "600392.SS",
@@ -6560,61 +6560,61 @@
       "symbol": "CBA.AX",
       "name": "Commonwealth Bank of Australia",
       "weight": 14.0,
-      "day": -0.66
+      "day": -0.89
     },
     {
       "symbol": "BHP.AX",
       "name": "BHP Group Ltd",
       "weight": 13.91,
-      "day": 1.19
+      "day": 1.63
     },
     {
       "symbol": "WBC.AX",
       "name": "Westpac Banking Corp",
       "weight": 6.07,
-      "day": -0.38
+      "day": -0.61
     },
     {
       "symbol": "ANZ.AX",
       "name": "ANZ Group Holdings Ltd",
       "weight": 5.84,
-      "day": -0.29
+      "day": -0.46
     },
     {
       "symbol": "NAB.AX",
       "name": "National Australia Bank Ltd",
       "weight": 5.66,
-      "day": -0.03
+      "day": -0.19
     },
     {
       "symbol": "CSL.AX",
       "name": "CSL Ltd",
       "weight": 4.82,
-      "day": 1.86
+      "day": 1.74
     },
     {
       "symbol": "WES.AX",
       "name": "Wesfarmers Ltd",
       "weight": 4.39,
-      "day": -0.5
+      "day": -0.98
     },
     {
       "symbol": "MQG.AX",
       "name": "Macquarie Group Ltd",
       "weight": 4.28,
-      "day": -0.5
+      "day": -0.45
     },
     {
       "symbol": "WDS.AX",
       "name": "Woodside Energy Group Ltd",
       "weight": 2.95,
-      "day": 0.24
+      "day": 0.33
     },
     {
       "symbol": "GMG.AX",
       "name": "Goodman Group",
       "weight": 2.76,
-      "day": -0.03
+      "day": 0.24
     }
   ],
   "THD": [
