@@ -1,43 +1,43 @@
 {
-  "built_at": "2026-12-08T02:00:16.673931Z",
+  "built_at": "2026-12-08T13:58:21.622458Z",
   "groups": {
     "Indices": [
       {
         "ticker": "QQQE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.25,
+        "intra": -0.76,
+        "5d": -0.7,
+        "20d": 0.15,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": -1.81,
         "rs": 70.0,
         "rs_chart": "data/charts/QQQE.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "MGK",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.27,
+        "intra": -0.19,
+        "5d": -2.94,
+        "20d": -3.44,
+        "atr_pct": 2.8,
+        "dist_sma50_atr": -2.87,
         "rs": 5.0,
         "rs_chart": "data/charts/MGK.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "QQQ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.57,
+        "intra": -0.4,
+        "5d": -2.13,
+        "20d": -1.82,
+        "atr_pct": 2.8,
+        "dist_sma50_atr": -2.63,
         "rs": 15.0,
         "rs_chart": "data/charts/QQQ.png",
         "long": [
@@ -46,16 +46,16 @@
         "short": [
           "SQQQ"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IBIT",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.14,
+        "intra": 2.76,
+        "5d": -18.1,
+        "20d": -37.13,
+        "atr_pct": 6.7,
+        "dist_sma50_atr": -5.33,
         "rs": 10.0,
         "rs_chart": "data/charts/IBIT.png",
         "long": [
@@ -66,46 +66,46 @@
           "SBIT",
           "BITI"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "RSP",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.91,
+        "intra": -1.01,
+        "5d": 0.04,
+        "20d": 0.8,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": 0.67,
         "rs": 100.0,
         "rs_chart": "data/charts/RSP.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "MDY",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -1.55,
+        "intra": -1.25,
+        "5d": 0.13,
+        "20d": 0.64,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": -0.24,
+        "rs": 95.0,
         "rs_chart": "data/charts/MDY.png",
         "long": [
           "MIDU"
         ],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "IWM",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.58,
+        "intra": -1.26,
+        "5d": -0.79,
+        "20d": -0.81,
+        "atr_pct": 1.9,
+        "dist_sma50_atr": -0.87,
         "rs": 100.0,
         "rs_chart": "data/charts/IWM.png",
         "long": [
@@ -114,17 +114,17 @@
         "short": [
           "TZA"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "TLT",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": 0.15,
+        "intra": 0.32,
+        "5d": -1.08,
+        "20d": -1.57,
+        "atr_pct": 1.0,
+        "dist_sma50_atr": 0.94,
+        "rs": 100.0,
         "rs_chart": "data/charts/TLT.png",
         "long": [
           "TMF"
@@ -132,17 +132,17 @@
         "short": [
           "TMV"
         ],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "SPY",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 0.0,
+        "daily": -0.95,
+        "intra": -0.51,
+        "5d": -1.61,
+        "20d": -1.92,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": -2.36,
+        "rs": 22.0,
         "rs_chart": "data/charts/SPY.png",
         "long": [
           "SPXL",
@@ -152,223 +152,223 @@
           "SPXS",
           "SH"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "ETHA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -5.1,
+        "intra": 0.41,
+        "5d": -10.51,
+        "20d": -34.55,
+        "atr_pct": 6.6,
+        "dist_sma50_atr": -5.05,
         "rs": 15.0,
         "rs_chart": "data/charts/ETHA.png",
         "long": [
           "ETHU"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "DIA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.62,
+        "intra": -0.79,
+        "5d": -0.59,
+        "20d": -1.41,
+        "atr_pct": 1.5,
+        "dist_sma50_atr": -1.19,
         "rs": 95.0,
         "rs_chart": "data/charts/DIA.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       }
     ],
     "Indices+ extra": [
       {
         "ticker": "UUP",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 65.0,
+        "daily": -0.27,
+        "intra": 0.03,
+        "5d": 0.34,
+        "20d": 2.75,
+        "atr_pct": 0.4,
+        "dist_sma50_atr": 5.97,
+        "rs": 55.0,
         "rs_chart": "data/charts/UUP.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "DVY",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.58,
+        "intra": -1.15,
+        "5d": -0.29,
+        "20d": 0.09,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 0.6,
         "rs": 100.0,
         "rs_chart": "data/charts/DVY.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "HYG",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.25,
+        "intra": -0.21,
+        "5d": -0.6,
+        "20d": -1.39,
+        "atr_pct": 0.4,
+        "dist_sma50_atr": -2.08,
         "rs": 100.0,
         "rs_chart": "data/charts/HYG.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "BSOL",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -4.51,
+        "intra": -2.37,
+        "5d": -15.9,
+        "20d": -33.52,
+        "atr_pct": 7.5,
+        "dist_sma50_atr": -4.76,
         "rs": 0.0,
         "rs_chart": "data/charts/BSOL.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "VUG",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.14,
+        "intra": -0.15,
+        "5d": -2.85,
+        "20d": -3.2,
+        "atr_pct": 2.6,
+        "dist_sma50_atr": -2.79,
         "rs": 5.0,
         "rs_chart": "data/charts/VUG.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "VTV",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -0.9,
+        "intra": -1.01,
+        "5d": 0.05,
+        "20d": 0.18,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 0.05,
+        "rs": 95.0,
         "rs_chart": "data/charts/VTV.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "IWO",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.93,
+        "intra": -1.4,
+        "5d": -0.09,
+        "20d": 1.07,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": -0.25,
         "rs": 100.0,
         "rs_chart": "data/charts/IWO.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "IWN",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.27,
+        "intra": -1.16,
+        "5d": -1.47,
+        "20d": -2.66,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": -1.61,
         "rs": 100.0,
         "rs_chart": "data/charts/IWN.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "SPHB",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 35.0,
+        "daily": -3.2,
+        "intra": -0.45,
+        "5d": -1.8,
+        "20d": -0.86,
+        "atr_pct": 4.3,
+        "dist_sma50_atr": -1.86,
+        "rs": 15.0,
         "rs_chart": "data/charts/SPHB.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IWD",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.43,
+        "intra": -0.85,
+        "5d": -0.24,
+        "20d": -0.5,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": -0.01,
         "rs": 100.0,
         "rs_chart": "data/charts/IWD.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "FFTY",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.73,
+        "intra": -0.82,
+        "5d": 3.08,
+        "20d": 4.61,
+        "atr_pct": 2.0,
+        "dist_sma50_atr": -2.51,
         "rs": 100.0,
         "rs_chart": "data/charts/FFTY.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       }
     ],
     "S&P Style ETFs": [
       {
         "ticker": "IJS",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -1.5,
+        "intra": -1.34,
+        "5d": -1.79,
+        "20d": -2.13,
+        "atr_pct": 1.7,
+        "dist_sma50_atr": -1.32,
+        "rs": 95.0,
         "rs_chart": "data/charts/IJS.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IJR",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -1.51,
+        "intra": -1.14,
+        "5d": -0.96,
+        "20d": -0.81,
+        "atr_pct": 1.7,
+        "dist_sma50_atr": -0.71,
+        "rs": 95.0,
         "rs_chart": "data/charts/IJR.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IJT",
@@ -386,31 +386,31 @@
       },
       {
         "ticker": "IJJ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -1.36,
+        "intra": -1.27,
+        "5d": -0.82,
+        "20d": -0.38,
+        "atr_pct": 1.5,
+        "dist_sma50_atr": -0.07,
+        "rs": 95.0,
         "rs_chart": "data/charts/IJJ.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "IJH",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -1.55,
+        "intra": -1.29,
+        "5d": 0.15,
+        "20d": 0.68,
+        "atr_pct": 1.7,
+        "dist_sma50_atr": -0.22,
+        "rs": 95.0,
         "rs_chart": "data/charts/IJH.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "IJK",
@@ -428,56 +428,56 @@
       },
       {
         "ticker": "IVE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.74,
+        "intra": -0.91,
+        "5d": -0.25,
+        "20d": 0.83,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 0.43,
         "rs": 100.0,
         "rs_chart": "data/charts/IVE.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "IVV",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 10.0,
+        "daily": -0.97,
+        "intra": -0.51,
+        "5d": -1.48,
+        "20d": -1.94,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": -2.39,
+        "rs": 5.0,
         "rs_chart": "data/charts/IVV.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IVW",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.23,
+        "intra": -0.22,
+        "5d": -2.79,
+        "20d": -4.44,
+        "atr_pct": 2.7,
+        "dist_sma50_atr": -3.1,
         "rs": 5.0,
         "rs_chart": "data/charts/IVW.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       }
     ],
     "Sel Sectors": [
       {
         "ticker": "XLK",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.23,
+        "intra": -0.39,
+        "5d": -2.85,
+        "20d": -4.56,
+        "atr_pct": 3.9,
+        "dist_sma50_atr": -3.09,
         "rs": 10.0,
         "rs_chart": "data/charts/XLK.png",
         "long": [
@@ -486,48 +486,48 @@
         "short": [
           "TECS"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "XLI",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -2.19,
+        "intra": -1.21,
+        "5d": -0.02,
+        "20d": 2.61,
+        "atr_pct": 2.0,
+        "dist_sma50_atr": -0.15,
+        "rs": 85.0,
         "rs_chart": "data/charts/XLI.png",
         "long": [
           "DUSL"
         ],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "XLC",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": 1.74,
+        "intra": 0.42,
+        "5d": 0.59,
+        "20d": 4.89,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": 0.99,
+        "rs": 100.0,
         "rs_chart": "data/charts/XLC.png",
         "long": [
           "LTL"
         ],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "XLF",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.35,
+        "intra": -0.92,
+        "5d": -1.09,
+        "20d": -1.59,
+        "atr_pct": 1.7,
+        "dist_sma50_atr": 0.2,
         "rs": 95.0,
         "rs_chart": "data/charts/XLF.png",
         "long": [
@@ -536,32 +536,32 @@
         "short": [
           "FAZ"
         ],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "XLU",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.56,
+        "intra": -0.56,
+        "5d": 1.38,
+        "20d": 2.39,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 2.8,
         "rs": 100.0,
         "rs_chart": "data/charts/XLU.png",
         "long": [
           "UTSL"
         ],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "XLY",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.18,
+        "intra": -0.87,
+        "5d": -2.46,
+        "20d": -0.21,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": 0.64,
         "rs": 100.0,
         "rs_chart": "data/charts/XLY.png",
         "long": [
@@ -570,16 +570,16 @@
         "short": [
           "SCC"
         ],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "XLRE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.38,
+        "intra": -0.87,
+        "5d": 1.14,
+        "20d": 0.43,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": 2.22,
         "rs": 100.0,
         "rs_chart": "data/charts/XLRE.png",
         "long": [
@@ -588,16 +588,16 @@
         "short": [
           "DRV"
         ],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "XLP",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.18,
+        "intra": -1.09,
+        "5d": 1.36,
+        "20d": 2.63,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": 3.08,
         "rs": 100.0,
         "rs_chart": "data/charts/XLP.png",
         "long": [
@@ -606,16 +606,16 @@
         "short": [
           "SZK"
         ],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "XLB",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.65,
+        "intra": -1.58,
+        "5d": -0.23,
+        "20d": -0.44,
+        "atr_pct": 1.9,
+        "dist_sma50_atr": 0.71,
         "rs": 100.0,
         "rs_chart": "data/charts/XLB.png",
         "long": [
@@ -624,17 +624,17 @@
         "short": [
           "SMN"
         ],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "XLE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": -0.67,
+        "intra": -1.19,
+        "5d": 0.43,
+        "20d": 1.41,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": -1.38,
+        "rs": 100.0,
         "rs_chart": "data/charts/XLE.png",
         "long": [
           "ERX"
@@ -642,209 +642,209 @@
         "short": [
           "ERY"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "XLV",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.02,
+        "intra": -0.57,
+        "5d": 1.11,
+        "20d": 0.29,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": 1.82,
         "rs": 95.0,
         "rs_chart": "data/charts/XLV.png",
         "long": [
           "CURE"
         ],
         "short": [],
-        "abc": null
+        "abc": "A"
       }
     ],
     "EW Sectors": [
       {
         "ticker": "RSPT",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 85.0,
+        "daily": -2.68,
+        "intra": -1.49,
+        "5d": -0.27,
+        "20d": 1.1,
+        "atr_pct": 3.4,
+        "dist_sma50_atr": -2.06,
+        "rs": 70.0,
         "rs_chart": "data/charts/RSPT.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "RSPC",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 1.34,
+        "intra": 0.76,
+        "5d": 1.17,
+        "20d": 4.74,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": 3.1,
         "rs": 100.0,
         "rs_chart": "data/charts/RSPC.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "RSPN",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -1.84,
+        "intra": -1.24,
+        "5d": 0.2,
+        "20d": 3.04,
+        "atr_pct": 1.7,
+        "dist_sma50_atr": 1.3,
+        "rs": 95.0,
         "rs_chart": "data/charts/RSPN.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "RSPF",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.41,
+        "intra": -0.04,
+        "5d": -1.71,
+        "20d": -1.57,
+        "atr_pct": 1.5,
+        "dist_sma50_atr": 0.41,
         "rs": 100.0,
         "rs_chart": "data/charts/RSPF.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "RSP",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.91,
+        "intra": -1.01,
+        "5d": 0.04,
+        "20d": 0.8,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": 0.67,
         "rs": 100.0,
         "rs_chart": "data/charts/RSP.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "RSPD",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.09,
+        "intra": -1.25,
+        "5d": -1.19,
+        "20d": -1.8,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": 1.13,
         "rs": 100.0,
         "rs_chart": "data/charts/RSPD.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "RSPU",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.52,
+        "intra": -0.66,
+        "5d": 1.15,
+        "20d": 2.54,
+        "atr_pct": 1.2,
+        "dist_sma50_atr": 3.3,
         "rs": 100.0,
         "rs_chart": "data/charts/RSPU.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "RSPR",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.74,
+        "intra": -1.04,
+        "5d": 0.32,
+        "20d": -0.1,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 2.05,
         "rs": 100.0,
         "rs_chart": "data/charts/RSPR.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "RSPH",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.02,
+        "intra": -0.07,
+        "5d": 1.14,
+        "20d": 0.2,
+        "atr_pct": 1.7,
+        "dist_sma50_atr": 2.0,
         "rs": 95.0,
         "rs_chart": "data/charts/RSPH.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "RSPM",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.38,
+        "intra": -1.55,
+        "5d": -0.48,
+        "20d": -0.96,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": 0.72,
         "rs": 100.0,
         "rs_chart": "data/charts/RSPM.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "RSPS",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.24,
+        "intra": -1.0,
+        "5d": 1.68,
+        "20d": 2.57,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": 3.04,
         "rs": 100.0,
         "rs_chart": "data/charts/RSPS.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "RSPG",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.03,
+        "intra": -1.25,
+        "5d": 0.15,
+        "20d": 1.99,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": -1.68,
         "rs": 95.0,
         "rs_chart": "data/charts/RSPG.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       }
     ],
     "Industries": [
       {
         "ticker": "TAN",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.11,
+        "intra": 0.03,
+        "5d": 0.78,
+        "20d": -17.71,
+        "atr_pct": 4.1,
+        "dist_sma50_atr": -2.19,
         "rs": 100.0,
         "rs_chart": "data/charts/TAN.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "KCE",
@@ -862,68 +862,68 @@
       },
       {
         "ticker": "IBUY",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.39,
+        "intra": -0.75,
+        "5d": -0.79,
+        "20d": -5.36,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": -1.25,
         "rs": 100.0,
         "rs_chart": "data/charts/IBUY.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "QQQE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.25,
+        "intra": -0.76,
+        "5d": -0.7,
+        "20d": 0.15,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": -1.81,
         "rs": 70.0,
         "rs_chart": "data/charts/QQQE.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "JETS",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": -2.73,
+        "intra": -2.63,
+        "5d": -2.66,
+        "20d": -3.13,
+        "atr_pct": 2.9,
+        "dist_sma50_atr": -0.1,
+        "rs": 80.0,
         "rs_chart": "data/charts/JETS.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "IBB",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.91,
+        "intra": -0.3,
+        "5d": 2.61,
+        "20d": 5.91,
+        "atr_pct": 2.4,
+        "dist_sma50_atr": 2.89,
         "rs": 100.0,
         "rs_chart": "data/charts/IBB.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "SMH",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -3.96,
+        "intra": -0.11,
+        "5d": -5.77,
+        "20d": -8.76,
+        "atr_pct": 6.3,
+        "dist_sma50_atr": -2.98,
         "rs": 5.0,
         "rs_chart": "data/charts/SMH.png",
         "long": [
@@ -932,178 +932,178 @@
         "short": [
           "SOXS"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "CIBR",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -3.44,
+        "intra": -3.53,
+        "5d": 6.36,
+        "20d": 18.23,
+        "atr_pct": 3.8,
+        "dist_sma50_atr": 1.69,
         "rs": 100.0,
         "rs_chart": "data/charts/CIBR.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "UTES",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.11,
+        "intra": -0.64,
+        "5d": 0.71,
+        "20d": 1.97,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": 0.76,
         "rs": 100.0,
         "rs_chart": "data/charts/UTES.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "ROBO",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 65.0,
+        "daily": -2.71,
+        "intra": -1.0,
+        "5d": -2.12,
+        "20d": -3.82,
+        "atr_pct": 3.2,
+        "dist_sma50_atr": -2.92,
+        "rs": 45.0,
         "rs_chart": "data/charts/ROBO.png",
         "long": [
           "UBOT"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IGV",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -2.14,
+        "intra": -2.31,
+        "5d": 0.01,
+        "20d": -0.12,
+        "atr_pct": 3.2,
+        "dist_sma50_atr": -1.56,
+        "rs": 95.0,
         "rs_chart": "data/charts/IGV.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "WCLD",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.39,
+        "intra": -2.54,
+        "5d": 1.97,
+        "20d": 4.55,
+        "atr_pct": 3.2,
+        "dist_sma50_atr": 0.15,
         "rs": 100.0,
         "rs_chart": "data/charts/WCLD.png",
         "long": [
           "CLDL"
         ],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "ITA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.68,
+        "intra": -1.18,
+        "5d": 1.05,
+        "20d": 4.29,
+        "atr_pct": 2.3,
+        "dist_sma50_atr": 1.32,
         "rs": 100.0,
         "rs_chart": "data/charts/ITA.png",
         "long": [
           "DFEN"
         ],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "PAVE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -2.53,
+        "intra": -1.77,
+        "5d": 0.53,
+        "20d": 3.25,
+        "atr_pct": 2.4,
+        "dist_sma50_atr": -0.06,
+        "rs": 90.0,
         "rs_chart": "data/charts/PAVE.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "BLOK",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 65.0,
+        "daily": -1.31,
+        "intra": 0.51,
+        "5d": -4.66,
+        "20d": -11.54,
+        "atr_pct": 5.0,
+        "dist_sma50_atr": -3.44,
+        "rs": 70.0,
         "rs_chart": "data/charts/BLOK.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "AIQ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 50.0,
+        "daily": -2.06,
+        "intra": -0.59,
+        "5d": -1.99,
+        "20d": -3.06,
+        "atr_pct": 3.3,
+        "dist_sma50_atr": -2.74,
+        "rs": 45.0,
         "rs_chart": "data/charts/AIQ.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IYZ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.17,
+        "intra": 0.47,
+        "5d": 3.97,
+        "20d": 8.88,
+        "atr_pct": 2.6,
+        "dist_sma50_atr": 0.71,
         "rs": 100.0,
         "rs_chart": "data/charts/IYZ.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "PEJ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.04,
+        "intra": -0.42,
+        "5d": 1.8,
+        "20d": 4.17,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": 3.36,
         "rs": 100.0,
         "rs_chart": "data/charts/PEJ.png",
         "long": [
           "OOTO"
         ],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "FDN",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.0,
+        "intra": -0.21,
+        "5d": 1.13,
+        "20d": 1.53,
+        "atr_pct": 2.6,
+        "dist_sma50_atr": -1.44,
         "rs": 100.0,
         "rs_chart": "data/charts/FDN.png",
         "long": [
@@ -1112,30 +1112,30 @@
         "short": [
           "WEBS"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "KBE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 90.0,
+        "daily": -1.57,
+        "intra": -1.78,
+        "5d": -4.72,
+        "20d": -7.86,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": -2.83,
+        "rs": 80.0,
         "rs_chart": "data/charts/KBE.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "UNG",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.9,
+        "intra": 0.51,
+        "5d": 3.05,
+        "20d": 4.92,
+        "atr_pct": 4.5,
+        "dist_sma50_atr": -0.74,
         "rs": 30.0,
         "rs_chart": "data/charts/UNG.png",
         "long": [
@@ -1144,62 +1144,62 @@
         "short": [
           "KOLD"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "BOAT",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 1.81,
+        "intra": 0.97,
+        "5d": 4.2,
+        "20d": 5.99,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": -0.09,
         "rs": 100.0,
         "rs_chart": "data/charts/BOAT.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "KWEB",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 75.0,
+        "daily": 2.19,
+        "intra": 0.61,
+        "5d": -1.47,
+        "20d": -13.55,
+        "atr_pct": 2.5,
+        "dist_sma50_atr": -2.99,
+        "rs": 95.0,
         "rs_chart": "data/charts/KWEB.png",
         "long": [
           "CWEB"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "KRE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 70.0,
+        "daily": -1.57,
+        "intra": -1.87,
+        "5d": -5.33,
+        "20d": -8.98,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": -3.15,
+        "rs": 60.0,
         "rs_chart": "data/charts/KRE.png",
         "long": [
           "DPST"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IBIT",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.14,
+        "intra": 2.76,
+        "5d": -18.1,
+        "20d": -37.13,
+        "atr_pct": 6.7,
+        "dist_sma50_atr": -5.33,
         "rs": 10.0,
         "rs_chart": "data/charts/IBIT.png",
         "long": [
@@ -1210,136 +1210,136 @@
           "SBIT",
           "BITI"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "XRT",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.11,
+        "intra": -1.15,
+        "5d": -2.98,
+        "20d": -3.26,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": -0.48,
         "rs": 100.0,
         "rs_chart": "data/charts/XRT.png",
         "long": [
           "RETL"
         ],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "IHI",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.55,
+        "intra": 0.12,
+        "5d": -0.28,
+        "20d": -0.9,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": 1.65,
         "rs": 95.0,
         "rs_chart": "data/charts/IHI.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "DRIV",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.72,
+        "intra": -0.87,
+        "5d": -3.83,
+        "20d": -7.96,
+        "atr_pct": 3.4,
+        "dist_sma50_atr": -3.34,
         "rs": 100.0,
         "rs_chart": "data/charts/DRIV.png",
         "long": [
           "EVAV"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "MSOS",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.72,
+        "intra": -2.0,
+        "5d": 0.0,
+        "20d": -19.1,
+        "atr_pct": 6.5,
+        "dist_sma50_atr": -2.15,
         "rs": 75.0,
         "rs_chart": "data/charts/MSOS.png",
         "long": [
           "MSOX"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "SOCL",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 85.0,
+        "daily": 0.93,
+        "intra": 0.49,
+        "5d": -0.13,
+        "20d": -5.27,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": -2.61,
+        "rs": 95.0,
         "rs_chart": "data/charts/SOCL.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "XLU",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.56,
+        "intra": -0.56,
+        "5d": 1.38,
+        "20d": 2.39,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 2.8,
         "rs": 100.0,
         "rs_chart": "data/charts/XLU.png",
         "long": [
           "UTSL"
         ],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "ARKF",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 60.0,
+        "daily": 0.75,
+        "intra": 0.73,
+        "5d": -0.13,
+        "20d": -7.13,
+        "atr_pct": 3.4,
+        "dist_sma50_atr": -2.81,
+        "rs": 85.0,
         "rs_chart": "data/charts/ARKF.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "SLX",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.51,
+        "intra": -0.78,
+        "5d": 0.92,
+        "20d": -1.36,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": -1.8,
         "rs": 100.0,
         "rs_chart": "data/charts/SLX.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "ARKK",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.49,
+        "intra": -0.1,
+        "5d": -1.78,
+        "20d": -6.97,
+        "atr_pct": 4.6,
+        "dist_sma50_atr": -2.61,
         "rs": 30.0,
         "rs_chart": "data/charts/ARKK.png",
         "long": [
@@ -1348,61 +1348,61 @@
         "short": [
           "SARK"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "XTN",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -2.61,
+        "intra": -2.3,
+        "5d": -0.67,
+        "20d": 1.27,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": 0.3,
+        "rs": 95.0,
         "rs_chart": "data/charts/XTN.png",
         "long": [
           "TPOR"
         ],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "XME",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.9,
+        "intra": -1.83,
+        "5d": -0.56,
+        "20d": -5.24,
+        "atr_pct": 3.6,
+        "dist_sma50_atr": -2.28,
         "rs": 100.0,
         "rs_chart": "data/charts/XME.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "KIE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.71,
+        "intra": -1.19,
+        "5d": -1.99,
+        "20d": -0.2,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": 0.95,
         "rs": 100.0,
         "rs_chart": "data/charts/KIE.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "GLD",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": -0.15,
+        "intra": 0.49,
+        "5d": 4.28,
+        "20d": -7.02,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": -2.1,
+        "rs": 100.0,
         "rs_chart": "data/charts/GLD.png",
         "long": [
           "UGL"
@@ -1410,44 +1410,44 @@
         "short": [
           "GLL"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "GXC",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 80.0,
+        "daily": 1.15,
+        "intra": 0.57,
+        "5d": -1.6,
+        "20d": -8.7,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": -3.48,
+        "rs": 95.0,
         "rs_chart": "data/charts/GXC.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "SCHH",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.42,
+        "intra": -0.84,
+        "5d": 1.29,
+        "20d": 0.6,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": 2.25,
         "rs": 100.0,
         "rs_chart": "data/charts/SCHH.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "GDX",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.8,
+        "intra": 0.32,
+        "5d": 5.4,
+        "20d": -6.16,
+        "atr_pct": 4.1,
+        "dist_sma50_atr": -0.13,
         "rs": 100.0,
         "rs_chart": "data/charts/GDX.png",
         "long": [
@@ -1458,30 +1458,30 @@
           "JDST",
           "GDXD"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IPAY",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": 0.31,
+        "intra": 0.17,
+        "5d": -0.9,
+        "20d": -4.39,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": -0.48,
+        "rs": 100.0,
         "rs_chart": "data/charts/IPAY.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IWM",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.58,
+        "intra": -1.26,
+        "5d": -0.79,
+        "20d": -0.81,
+        "atr_pct": 1.9,
+        "dist_sma50_atr": -0.87,
         "rs": 100.0,
         "rs_chart": "data/charts/IWM.png",
         "long": [
@@ -1490,16 +1490,16 @@
         "short": [
           "TZA"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "XOP",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.66,
+        "intra": -1.07,
+        "5d": -0.93,
+        "20d": -1.95,
+        "atr_pct": 2.7,
+        "dist_sma50_atr": -2.89,
         "rs": 95.0,
         "rs_chart": "data/charts/XOP.png",
         "long": [
@@ -1508,31 +1508,31 @@
         "short": [
           "DRIP"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "VNQ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.4,
+        "intra": -0.92,
+        "5d": 1.16,
+        "20d": 0.54,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": 2.2,
         "rs": 100.0,
         "rs_chart": "data/charts/VNQ.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "FXI",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 70.0,
+        "daily": 0.84,
+        "intra": 0.19,
+        "5d": -1.45,
+        "20d": -10.39,
+        "atr_pct": 1.5,
+        "dist_sma50_atr": -3.56,
+        "rs": 85.0,
         "rs_chart": "data/charts/FXI.png",
         "long": [
           "YINN"
@@ -1540,86 +1540,86 @@
         "short": [
           "YANG"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "DBA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": -0.19,
+        "intra": -0.04,
+        "5d": -0.15,
+        "20d": 1.23,
+        "atr_pct": 0.9,
+        "dist_sma50_atr": -3.2,
+        "rs": 100.0,
         "rs_chart": "data/charts/DBA.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "ICLN",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.37,
+        "intra": -0.67,
+        "5d": -0.54,
+        "20d": -9.97,
+        "atr_pct": 3.0,
+        "dist_sma50_atr": -2.37,
         "rs": 85.0,
         "rs_chart": "data/charts/ICLN.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "SILJ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.44,
+        "intra": 2.25,
+        "5d": 5.58,
+        "20d": -8.39,
+        "atr_pct": 4.7,
+        "dist_sma50_atr": -1.1,
         "rs": 100.0,
         "rs_chart": "data/charts/SILJ.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "REZ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.38,
+        "intra": -0.83,
+        "5d": 1.75,
+        "20d": 1.59,
+        "atr_pct": 1.5,
+        "dist_sma50_atr": 3.4,
         "rs": 100.0,
         "rs_chart": "data/charts/REZ.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "LIT",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.4,
+        "intra": -0.58,
+        "5d": -3.13,
+        "20d": -10.69,
+        "atr_pct": 2.9,
+        "dist_sma50_atr": -3.99,
         "rs": 100.0,
         "rs_chart": "data/charts/LIT.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "SLV",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.99,
+        "intra": 0.54,
+        "5d": 5.39,
+        "20d": -12.76,
+        "atr_pct": 4.1,
+        "dist_sma50_atr": -3.24,
         "rs": 90.0,
         "rs_chart": "data/charts/SLV.png",
         "long": [
@@ -1628,60 +1628,60 @@
         "short": [
           "ZSL"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "XHB",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.84,
+        "intra": -1.77,
+        "5d": -0.61,
+        "20d": -0.17,
+        "atr_pct": 2.5,
+        "dist_sma50_atr": 1.07,
         "rs": 100.0,
         "rs_chart": "data/charts/XHB.png",
         "long": [
           "NAIL"
         ],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "XHE",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.03,
+        "intra": 0.18,
+        "5d": 0.17,
+        "20d": 0.59,
+        "atr_pct": 2.2,
+        "dist_sma50_atr": 0.89,
         "rs": 100.0,
         "rs_chart": "data/charts/XHE.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "PBJ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.38,
+        "intra": -1.07,
+        "5d": 1.82,
+        "20d": -0.99,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": 0.18,
         "rs": 100.0,
         "rs_chart": "data/charts/PBJ.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "USO",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.24,
+        "intra": -2.59,
+        "5d": -1.45,
+        "20d": -8.72,
+        "atr_pct": 3.6,
+        "dist_sma50_atr": -2.52,
         "rs": 60.0,
         "rs_chart": "data/charts/USO.png",
         "long": [
@@ -1690,44 +1690,44 @@
         "short": [
           "SCO"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "DBC",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 65.0,
+        "daily": -1.11,
+        "intra": -0.67,
+        "5d": 0.2,
+        "20d": -6.69,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": -4.7,
+        "rs": 60.0,
         "rs_chart": "data/charts/DBC.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "FCG",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 90.0,
+        "daily": -0.67,
+        "intra": -1.1,
+        "5d": -2.0,
+        "20d": 0.11,
+        "atr_pct": 2.5,
+        "dist_sma50_atr": -2.13,
+        "rs": 95.0,
         "rs_chart": "data/charts/FCG.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "XBI",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.76,
+        "intra": -0.7,
+        "5d": 0.84,
+        "20d": 6.17,
+        "atr_pct": 2.9,
+        "dist_sma50_atr": 1.86,
         "rs": 100.0,
         "rs_chart": "data/charts/XBI.png",
         "long": [
@@ -1736,89 +1736,89 @@
         "short": [
           "LABD"
         ],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "ARKG",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 45.0,
+        "daily": -1.68,
+        "intra": 0.44,
+        "5d": 2.53,
+        "20d": -1.87,
+        "atr_pct": 5.3,
+        "dist_sma50_atr": -1.16,
+        "rs": 65.0,
         "rs_chart": "data/charts/ARKG.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "CPER",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.37,
+        "intra": 0.36,
+        "5d": 0.33,
+        "20d": -12.16,
+        "atr_pct": 2.3,
+        "dist_sma50_atr": -5.11,
         "rs": 45.0,
         "rs_chart": "data/charts/CPER.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "XES",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -2.39,
+        "intra": -1.6,
+        "5d": -1.26,
+        "20d": 1.29,
+        "atr_pct": 3.3,
+        "dist_sma50_atr": -1.89,
+        "rs": 95.0,
         "rs_chart": "data/charts/XES.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "OIH",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 100.0,
+        "daily": -1.97,
+        "intra": -1.65,
+        "5d": -1.57,
+        "20d": -0.74,
+        "atr_pct": 3.1,
+        "dist_sma50_atr": -1.78,
+        "rs": 95.0,
         "rs_chart": "data/charts/OIH.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "PPH",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.08,
+        "intra": -0.78,
+        "5d": 1.7,
+        "20d": 2.67,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": 2.8,
         "rs": 100.0,
         "rs_chart": "data/charts/PPH.png",
         "long": [
           "PILL"
         ],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "FNGS",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 5.0,
+        "daily": 0.06,
+        "intra": 0.83,
+        "5d": -2.29,
+        "20d": -2.81,
+        "atr_pct": 2.9,
+        "dist_sma50_atr": -2.91,
+        "rs": 10.0,
         "rs_chart": "data/charts/FNGS.png",
         "long": [
           "FNGB"
@@ -1826,437 +1826,437 @@
         "short": [
           "FNGD"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "URA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.83,
+        "intra": -1.3,
+        "5d": -0.87,
+        "20d": -8.53,
+        "atr_pct": 4.4,
+        "dist_sma50_atr": -2.94,
         "rs": 100.0,
         "rs_chart": "data/charts/URA.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "WGMI",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 80.0,
+        "daily": -5.04,
+        "intra": -1.54,
+        "5d": -3.82,
+        "20d": -12.72,
+        "atr_pct": 10.9,
+        "dist_sma50_atr": -2.51,
+        "rs": 85.0,
         "rs_chart": "data/charts/WGMI.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "REMX",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.91,
+        "intra": -0.68,
+        "5d": -1.07,
+        "20d": -11.63,
+        "atr_pct": 4.2,
+        "dist_sma50_atr": -3.29,
         "rs": 100.0,
         "rs_chart": "data/charts/REMX.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       }
     ],
     "Countries": [
       {
         "ticker": "EZA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.05,
+        "intra": 0.41,
+        "5d": 1.6,
+        "20d": -8.23,
+        "atr_pct": 2.4,
+        "dist_sma50_atr": -1.09,
         "rs": 100.0,
         "rs_chart": "data/charts/EZA.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "ARGT",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.87,
+        "intra": -0.79,
+        "5d": -3.39,
+        "20d": -6.81,
+        "atr_pct": 3.1,
+        "dist_sma50_atr": -4.14,
         "rs": 100.0,
         "rs_chart": "data/charts/ARGT.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.07,
+        "intra": 0.21,
+        "5d": 2.58,
+        "20d": -1.78,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": 0.0,
         "rs": 100.0,
         "rs_chart": "data/charts/EWA.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "THD",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 55.0,
+        "daily": -0.12,
+        "intra": -0.15,
+        "5d": -1.05,
+        "20d": -0.86,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": -3.31,
+        "rs": 70.0,
         "rs_chart": "data/charts/THD.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EIDO",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.93,
+        "intra": 0.09,
+        "5d": -1.66,
+        "20d": 5.86,
+        "atr_pct": 2.0,
+        "dist_sma50_atr": -0.5,
         "rs": 100.0,
         "rs_chart": "data/charts/EIDO.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "EWC",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.66,
+        "intra": -0.58,
+        "5d": 1.44,
+        "20d": -2.47,
+        "atr_pct": 1.5,
+        "dist_sma50_atr": -0.92,
         "rs": 100.0,
         "rs_chart": "data/charts/EWC.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "GREK",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 90.0,
+        "daily": -0.17,
+        "intra": 1.09,
+        "5d": 2.38,
+        "20d": -0.64,
+        "atr_pct": 2.0,
+        "dist_sma50_atr": -0.98,
+        "rs": 95.0,
         "rs_chart": "data/charts/GREK.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWP",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": 1.18,
+        "intra": 0.95,
+        "5d": 0.59,
+        "20d": -0.43,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": -0.4,
+        "rs": 100.0,
         "rs_chart": "data/charts/EWP.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWG",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": 0.74,
+        "intra": 0.39,
+        "5d": 1.54,
+        "20d": -1.78,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": -0.92,
+        "rs": 100.0,
         "rs_chart": "data/charts/EWG.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWL",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.3,
+        "intra": 0.11,
+        "5d": 0.49,
+        "20d": -1.28,
+        "atr_pct": 1.2,
+        "dist_sma50_atr": 1.47,
         "rs": 100.0,
         "rs_chart": "data/charts/EWL.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "EUFN",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 85.0,
+        "daily": 1.15,
+        "intra": 0.8,
+        "5d": -0.05,
+        "20d": -2.0,
+        "atr_pct": 1.7,
+        "dist_sma50_atr": -1.27,
+        "rs": 100.0,
         "rs_chart": "data/charts/EUFN.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWY",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -2.65,
+        "intra": 0.12,
+        "5d": -0.41,
+        "20d": 5.21,
+        "atr_pct": 5.1,
+        "dist_sma50_atr": -1.35,
         "rs": 95.0,
         "rs_chart": "data/charts/EWY.png",
         "long": [
           "KORU"
         ],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "IEUR",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.62,
+        "intra": 0.37,
+        "5d": 1.43,
+        "20d": -0.76,
+        "atr_pct": 1.2,
+        "dist_sma50_atr": -0.15,
         "rs": 100.0,
         "rs_chart": "data/charts/IEUR.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EFA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 95.0,
+        "daily": -0.04,
+        "intra": 0.11,
+        "5d": 1.09,
+        "20d": -0.36,
+        "atr_pct": 1.2,
+        "dist_sma50_atr": -0.89,
+        "rs": 100.0,
         "rs_chart": "data/charts/EFA.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "ACWI",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.92,
+        "intra": -0.35,
+        "5d": -1.04,
+        "20d": -1.57,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": -2.12,
         "rs": 95.0,
         "rs_chart": "data/charts/ACWI.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "IEV",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.57,
+        "intra": 0.38,
+        "5d": 1.44,
+        "20d": -0.57,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": -0.08,
         "rs": 100.0,
         "rs_chart": "data/charts/IEV.png",
         "long": [
           "EURL"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWQ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.77,
+        "intra": 0.44,
+        "5d": 2.48,
+        "20d": 1.0,
+        "atr_pct": 1.2,
+        "dist_sma50_atr": 1.72,
         "rs": 100.0,
         "rs_chart": "data/charts/EWQ.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "EWI",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 90.0,
+        "daily": 0.97,
+        "intra": 0.56,
+        "5d": 0.94,
+        "20d": -1.03,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": -0.71,
+        "rs": 100.0,
         "rs_chart": "data/charts/EWI.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWJ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 85.0,
+        "daily": -1.38,
+        "intra": -0.37,
+        "5d": -0.47,
+        "20d": 1.42,
+        "atr_pct": 1.8,
+        "dist_sma50_atr": -2.04,
+        "rs": 80.0,
         "rs_chart": "data/charts/EWJ.png",
         "long": [
           "EZJ"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWW",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.77,
+        "intra": -0.65,
+        "5d": -1.95,
+        "20d": -6.09,
+        "atr_pct": 2.0,
+        "dist_sma50_atr": -1.34,
         "rs": 100.0,
         "rs_chart": "data/charts/EWW.png",
         "long": [
           "MEXX"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "ECH",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.11,
+        "intra": -0.17,
+        "5d": -0.46,
+        "20d": -2.41,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": -1.51,
         "rs": 100.0,
         "rs_chart": "data/charts/ECH.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWD",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.99,
+        "intra": 0.78,
+        "5d": 1.29,
+        "20d": 0.02,
+        "atr_pct": 1.5,
+        "dist_sma50_atr": 0.83,
         "rs": 100.0,
         "rs_chart": "data/charts/EWD.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "ASHR",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.66,
+        "intra": -0.03,
+        "5d": -2.63,
+        "20d": -1.51,
+        "atr_pct": 1.4,
+        "dist_sma50_atr": -2.19,
         "rs": 100.0,
         "rs_chart": "data/charts/ASHR.png",
         "long": [
           "CHAU"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWS",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 55.0,
+        "daily": -1.31,
+        "intra": 0.11,
+        "5d": -1.44,
+        "20d": -6.05,
+        "atr_pct": 1.3,
+        "dist_sma50_atr": -6.23,
+        "rs": 40.0,
         "rs_chart": "data/charts/EWS.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "KSA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.31,
+        "intra": -0.14,
+        "5d": 0.34,
+        "20d": 1.51,
+        "atr_pct": 0.9,
+        "dist_sma50_atr": 0.61,
         "rs": 100.0,
         "rs_chart": "data/charts/KSA.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "INDA",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": 0.74,
+        "intra": 0.21,
+        "5d": -0.84,
+        "20d": 4.11,
+        "atr_pct": 1.1,
+        "dist_sma50_atr": 6.69,
         "rs": 100.0,
         "rs_chart": "data/charts/INDA.png",
         "long": [
           "INDL"
         ],
         "short": [],
-        "abc": null
+        "abc": "A"
       },
       {
         "ticker": "EEM",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 75.0,
+        "daily": -1.86,
+        "intra": -0.02,
+        "5d": -2.89,
+        "20d": -2.19,
+        "atr_pct": 2.7,
+        "dist_sma50_atr": -2.36,
+        "rs": 70.0,
         "rs_chart": "data/charts/EEM.png",
         "long": [
           "EDC"
@@ -2264,207 +2264,207 @@
         "short": [
           "EDZ"
         ],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWZ",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.45,
+        "intra": -1.99,
+        "5d": -6.79,
+        "20d": -3.03,
+        "atr_pct": 3.4,
+        "dist_sma50_atr": -3.74,
         "rs": 90.0,
         "rs_chart": "data/charts/EWZ.png",
         "long": [
           "BRZU"
         ],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "TUR",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -1.71,
+        "intra": 0.0,
+        "5d": -2.22,
+        "20d": -8.23,
+        "atr_pct": 2.1,
+        "dist_sma50_atr": -4.61,
         "rs": 100.0,
         "rs_chart": "data/charts/TUR.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "EWH",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
+        "daily": -0.18,
+        "intra": -0.04,
+        "5d": 0.89,
+        "20d": -3.26,
+        "atr_pct": 1.1,
+        "dist_sma50_atr": 0.79,
         "rs": 100.0,
         "rs_chart": "data/charts/EWH.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "B"
       },
       {
         "ticker": "EWT",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 25.0,
+        "daily": -5.53,
+        "intra": -0.22,
+        "5d": -6.64,
+        "20d": -4.9,
+        "atr_pct": 5.9,
+        "dist_sma50_atr": -2.68,
+        "rs": 0.0,
         "rs_chart": "data/charts/EWT.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       },
       {
         "ticker": "MCHI",
-        "daily": null,
-        "intra": null,
-        "5d": null,
-        "20d": null,
-        "atr_pct": null,
-        "dist_sma50_atr": null,
-        "rs": 75.0,
+        "daily": 0.88,
+        "intra": 0.41,
+        "5d": -1.59,
+        "20d": -9.44,
+        "atr_pct": 1.6,
+        "dist_sma50_atr": -3.64,
+        "rs": 95.0,
         "rs_chart": "data/charts/MCHI.png",
         "long": [],
         "short": [],
-        "abc": null
+        "abc": "C"
       }
     ]
   },
   "column_ranges": {
     "Indices": {
       "daily": [
-        -10,
-        10
+        -5.1,
+        0.15
       ],
       "intra": [
-        -10,
-        10
+        -1.26,
+        2.76
       ],
       "5d": [
-        -20,
-        20
+        -18.1,
+        0.13
       ],
       "20d": [
-        -30,
-        30
+        -37.13,
+        0.8
       ]
     },
     "Indices+ extra": {
       "daily": [
-        -10,
-        10
+        -4.51,
+        -0.25
       ],
       "intra": [
-        -10,
-        10
+        -2.37,
+        0.03
       ],
       "5d": [
-        -20,
-        20
+        -15.9,
+        3.08
       ],
       "20d": [
-        -30,
-        30
+        -33.52,
+        4.61
       ]
     },
     "S&P Style ETFs": {
       "daily": [
         -1.75,
-        -1.51
+        -0.74
       ],
       "intra": [
         -1.49,
-        -1.18
+        -0.22
       ],
       "5d": [
-        -0.08,
+        -2.79,
         1.04
       ],
       "20d": [
-        0.55,
+        -4.44,
         1.79
       ]
     },
     "Sel Sectors": {
       "daily": [
-        -10,
-        10
+        -2.23,
+        1.74
       ],
       "intra": [
-        -10,
-        10
+        -1.58,
+        0.42
       ],
       "5d": [
-        -20,
-        20
+        -2.85,
+        1.38
       ],
       "20d": [
-        -30,
-        30
+        -4.56,
+        4.89
       ]
     },
     "EW Sectors": {
       "daily": [
-        -10,
-        10
+        -2.68,
+        1.34
       ],
       "intra": [
-        -10,
-        10
+        -1.55,
+        0.76
       ],
       "5d": [
-        -20,
-        20
+        -1.71,
+        1.68
       ],
       "20d": [
-        -30,
-        30
+        -1.8,
+        4.74
       ]
     },
     "Industries": {
       "daily": [
-        -1.3,
-        -1.3
+        -5.04,
+        2.19
       ],
       "intra": [
-        -1.55,
-        -1.55
+        -3.53,
+        2.76
       ],
       "5d": [
-        -1.45,
-        -1.45
+        -18.1,
+        6.36
       ],
       "20d": [
-        -3.52,
-        -3.52
+        -37.13,
+        18.23
       ]
     },
     "Countries": {
       "daily": [
-        -10,
-        10
+        -5.53,
+        1.18
       ],
       "intra": [
-        -10,
-        10
+        -1.99,
+        1.09
       ],
       "5d": [
-        -20,
-        20
+        -6.79,
+        2.58
       ],
       "20d": [
-        -30,
-        30
+        -9.44,
+        5.86
       ]
     }
   }
