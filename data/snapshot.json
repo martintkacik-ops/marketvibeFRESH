@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-10T00:42:44.780686Z",
+  "built_at": "2026-12-10T02:31:24.529439Z",
   "groups": {
     "Indices": [
       {
@@ -33,7 +33,7 @@
       {
         "ticker": "QQQ",
         "daily": 0.61,
-        "intra": 1.09,
+        "intra": 1.08,
         "5d": -1.89,
         "20d": -3.12,
         "atr_pct": 2.7,
@@ -51,11 +51,11 @@
       {
         "ticker": "IBIT",
         "daily": 5.66,
-        "intra": 1.18,
+        "intra": 1.19,
         "5d": -15.87,
         "20d": -31.93,
         "atr_pct": 6.2,
-        "dist_sma50_atr": -4.98,
+        "dist_sma50_atr": -4.97,
         "rs": 15.0,
         "rs_chart": "data/charts/IBIT.png",
         "long": [
@@ -71,7 +71,7 @@
       {
         "ticker": "RSP",
         "daily": 0.22,
-        "intra": 0.3,
+        "intra": 0.29,
         "5d": -0.62,
         "20d": -1.19,
         "atr_pct": 1.4,
@@ -119,11 +119,11 @@
       {
         "ticker": "TLT",
         "daily": 0.86,
-        "intra": 0.22,
+        "intra": 0.21,
         "5d": 1.59,
-        "20d": 0.23,
+        "20d": 0.64,
         "atr_pct": 1.0,
-        "dist_sma50_atr": 1.33,
+        "dist_sma50_atr": 1.72,
         "rs": 100.0,
         "rs_chart": "data/charts/TLT.png",
         "long": [
@@ -132,7 +132,7 @@
         "short": [
           "TMV"
         ],
-        "abc": "B"
+        "abc": "A"
       },
       {
         "ticker": "SPY",
@@ -157,7 +157,7 @@
       {
         "ticker": "ETHA",
         "daily": 4.91,
-        "intra": 1.67,
+        "intra": 1.83,
         "5d": -10.03,
         "20d": -26.87,
         "atr_pct": 6.2,
@@ -193,7 +193,7 @@
         "5d": -0.13,
         "20d": 2.64,
         "atr_pct": 0.4,
-        "dist_sma50_atr": 5.31,
+        "dist_sma50_atr": 5.29,
         "rs": 20.0,
         "rs_chart": "data/charts/UUP.png",
         "long": [],
@@ -219,9 +219,9 @@
         "daily": 0.17,
         "intra": 0.13,
         "5d": 0.01,
-        "20d": -1.09,
+        "20d": -0.58,
         "atr_pct": 0.3,
-        "dist_sma50_atr": -1.43,
+        "dist_sma50_atr": -0.16,
         "rs": 100.0,
         "rs_chart": "data/charts/HYG.png",
         "long": [],
@@ -235,7 +235,7 @@
         "5d": -14.23,
         "20d": -25.17,
         "atr_pct": 6.8,
-        "dist_sma50_atr": -4.56,
+        "dist_sma50_atr": -4.55,
         "rs": 5.0,
         "rs_chart": "data/charts/BSOL.png",
         "long": [],
@@ -329,7 +329,7 @@
       {
         "ticker": "FFTY",
         "daily": -0.84,
-        "intra": -0.57,
+        "intra": -0.56,
         "5d": 0.13,
         "20d": 2.42,
         "atr_pct": 1.9,
@@ -359,7 +359,7 @@
       {
         "ticker": "IJR",
         "daily": 0.72,
-        "intra": 0.74,
+        "intra": 0.73,
         "5d": -0.93,
         "20d": -2.63,
         "atr_pct": 1.7,
@@ -433,7 +433,7 @@
         "5d": -0.79,
         "20d": -1.15,
         "atr_pct": 1.2,
-        "dist_sma50_atr": 0.45,
+        "dist_sma50_atr": 0.44,
         "rs": 100.0,
         "rs_chart": "data/charts/IVE.png",
         "long": [],
@@ -457,7 +457,7 @@
       {
         "ticker": "IVW",
         "daily": 0.12,
-        "intra": 0.54,
+        "intra": 0.53,
         "5d": -3.01,
         "20d": -5.43,
         "atr_pct": 2.5,
@@ -721,7 +721,7 @@
       {
         "ticker": "RSP",
         "daily": 0.22,
-        "intra": 0.3,
+        "intra": 0.29,
         "5d": -0.62,
         "20d": -1.19,
         "atr_pct": 1.4,
@@ -748,12 +748,12 @@
       },
       {
         "ticker": "RSPU",
-        "daily": 0.04,
-        "intra": -0.01,
+        "daily": 0.05,
+        "intra": 0.0,
         "5d": -1.41,
         "20d": 0.23,
         "atr_pct": 1.2,
-        "dist_sma50_atr": 2.13,
+        "dist_sma50_atr": 2.12,
         "rs": 75.0,
         "rs_chart": "data/charts/RSPU.png",
         "long": [],
@@ -765,7 +765,7 @@
         "daily": 0.24,
         "intra": 0.55,
         "5d": 0.31,
-        "20d": -0.97,
+        "20d": -0.96,
         "atr_pct": 1.3,
         "dist_sma50_atr": 1.95,
         "rs": 90.0,
@@ -905,7 +905,7 @@
       {
         "ticker": "IBB",
         "daily": 0.39,
-        "intra": 0.28,
+        "intra": 0.24,
         "5d": -0.45,
         "20d": 3.75,
         "atr_pct": 2.3,
@@ -919,7 +919,7 @@
       {
         "ticker": "SMH",
         "daily": 3.04,
-        "intra": 3.27,
+        "intra": 3.22,
         "5d": -4.32,
         "20d": -9.9,
         "atr_pct": 5.7,
@@ -937,7 +937,7 @@
       {
         "ticker": "CIBR",
         "daily": -2.62,
-        "intra": -1.03,
+        "intra": -1.11,
         "5d": 7.21,
         "20d": 15.81,
         "atr_pct": 3.9,
@@ -1195,11 +1195,11 @@
       {
         "ticker": "IBIT",
         "daily": 5.66,
-        "intra": 1.18,
+        "intra": 1.19,
         "5d": -15.87,
         "20d": -31.93,
         "atr_pct": 6.2,
-        "dist_sma50_atr": -4.98,
+        "dist_sma50_atr": -4.97,
         "rs": 15.0,
         "rs_chart": "data/charts/IBIT.png",
         "long": [
@@ -1276,12 +1276,12 @@
       },
       {
         "ticker": "SOCL",
-        "daily": 0.31,
+        "daily": 0.3,
         "intra": 0.82,
         "5d": -0.45,
-        "20d": -4.81,
+        "20d": -4.82,
         "atr_pct": 2.0,
-        "dist_sma50_atr": -2.12,
+        "dist_sma50_atr": -2.13,
         "rs": 95.0,
         "rs_chart": "data/charts/SOCL.png",
         "long": [],
@@ -1311,7 +1311,7 @@
         "5d": 0.02,
         "20d": -4.69,
         "atr_pct": 3.2,
-        "dist_sma50_atr": -1.94,
+        "dist_sma50_atr": -1.93,
         "rs": 100.0,
         "rs_chart": "data/charts/ARKF.png",
         "long": [],
@@ -1416,7 +1416,7 @@
         "ticker": "GXC",
         "daily": 0.1,
         "intra": 0.37,
-        "5d": -1.02,
+        "5d": -1.01,
         "20d": -6.52,
         "atr_pct": 1.5,
         "dist_sma50_atr": -2.97,
@@ -1428,12 +1428,12 @@
       },
       {
         "ticker": "SCHH",
-        "daily": -0.81,
-        "intra": 0.76,
-        "5d": -0.38,
-        "20d": -2.26,
+        "daily": 0.18,
+        "intra": 0.73,
+        "5d": 0.61,
+        "20d": -1.28,
         "atr_pct": 1.4,
-        "dist_sma50_atr": 1.11,
+        "dist_sma50_atr": 1.89,
         "rs": 85.0,
         "rs_chart": "data/charts/SCHH.png",
         "long": [],
@@ -1559,7 +1559,7 @@
       {
         "ticker": "ICLN",
         "daily": 0.14,
-        "intra": 1.03,
+        "intra": 0.82,
         "5d": -3.91,
         "20d": -8.61,
         "atr_pct": 2.9,
@@ -1648,12 +1648,12 @@
       },
       {
         "ticker": "XHE",
-        "daily": -0.94,
-        "intra": -1.48,
-        "5d": -1.24,
-        "20d": -2.23,
+        "daily": -0.93,
+        "intra": -1.47,
+        "5d": -1.23,
+        "20d": -2.22,
         "atr_pct": 2.1,
-        "dist_sma50_atr": 0.5,
+        "dist_sma50_atr": 0.51,
         "rs": 70.0,
         "rs_chart": "data/charts/XHE.png",
         "long": [],
@@ -1759,7 +1759,7 @@
         "5d": 0.36,
         "20d": -10.52,
         "atr_pct": 2.1,
-        "dist_sma50_atr": -4.41,
+        "dist_sma50_atr": -4.4,
         "rs": 55.0,
         "rs_chart": "data/charts/CPER.png",
         "long": [],
@@ -1801,7 +1801,7 @@
         "5d": 0.36,
         "20d": -0.62,
         "atr_pct": 1.7,
-        "dist_sma50_atr": 2.15,
+        "dist_sma50_atr": 2.14,
         "rs": 80.0,
         "rs_chart": "data/charts/PPH.png",
         "long": [
@@ -1817,7 +1817,7 @@
         "5d": -2.01,
         "20d": -3.63,
         "atr_pct": 2.7,
-        "dist_sma50_atr": -2.39,
+        "dist_sma50_atr": -2.38,
         "rs": 25.0,
         "rs_chart": "data/charts/FNGS.png",
         "long": [
@@ -1831,7 +1831,7 @@
       {
         "ticker": "URA",
         "daily": 1.21,
-        "intra": 0.96,
+        "intra": 0.94,
         "5d": -1.92,
         "20d": -9.29,
         "atr_pct": 4.2,
@@ -2015,7 +2015,7 @@
       {
         "ticker": "EUFN",
         "daily": 0.5,
-        "intra": 0.34,
+        "intra": 0.26,
         "5d": -0.24,
         "20d": -5.22,
         "atr_pct": 1.6,
@@ -2059,7 +2059,7 @@
       {
         "ticker": "EFA",
         "daily": 0.25,
-        "intra": 0.41,
+        "intra": 0.4,
         "5d": -0.06,
         "20d": -2.45,
         "atr_pct": 1.2,
@@ -2211,7 +2211,7 @@
         "5d": -0.84,
         "20d": -7.15,
         "atr_pct": 1.3,
-        "dist_sma50_atr": -5.49,
+        "dist_sma50_atr": -5.48,
         "rs": 30.0,
         "rs_chart": "data/charts/EWS.png",
         "long": [],
@@ -2255,7 +2255,7 @@
         "5d": -1.6,
         "20d": -2.59,
         "atr_pct": 2.5,
-        "dist_sma50_atr": -1.73,
+        "dist_sma50_atr": -1.72,
         "rs": 65.0,
         "rs_chart": "data/charts/EEM.png",
         "long": [
@@ -2289,7 +2289,7 @@
         "5d": -2.28,
         "20d": -8.38,
         "atr_pct": 2.0,
-        "dist_sma50_atr": -3.81,
+        "dist_sma50_atr": -3.79,
         "rs": 100.0,
         "rs_chart": "data/charts/TUR.png",
         "long": [],
@@ -2303,7 +2303,7 @@
         "5d": 0.31,
         "20d": -2.28,
         "atr_pct": 1.1,
-        "dist_sma50_atr": 1.5,
+        "dist_sma50_atr": 1.49,
         "rs": 95.0,
         "rs_chart": "data/charts/EWH.png",
         "long": [],
@@ -2347,8 +2347,8 @@
         5.66
       ],
       "intra": [
-        0.22,
-        1.67
+        0.21,
+        1.83
       ],
       "5d": [
         -15.87,
@@ -2356,7 +2356,7 @@
       ],
       "20d": [
         -31.93,
-        0.23
+        0.64
       ]
     },
     "Indices+ extra": {
@@ -2365,7 +2365,7 @@
         3.48
       ],
       "intra": [
-        -0.57,
+        -0.56,
         2.6
       ],
       "5d": [
