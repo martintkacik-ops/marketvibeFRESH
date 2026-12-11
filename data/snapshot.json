@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-11T00:47:17.024236Z",
+  "built_at": "2026-12-11T00:52:17.243693Z",
   "groups": {
     "Indices": [
       {
@@ -1817,7 +1817,7 @@
         "5d": -3.68,
         "20d": -7.6,
         "atr_pct": 2.8,
-        "dist_sma50_atr": -2.91,
+        "dist_sma50_atr": -2.9,
         "rs": 45.0,
         "rs_chart": "data/charts/FNGS.png",
         "long": [

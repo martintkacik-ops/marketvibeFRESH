@@ -3442,7 +3442,7 @@
       "symbol": "6954.T",
       "name": "Fanuc Corp",
       "weight": 1.84,
-      "day": -2.79
+      "day": -2.59
     },
     {
       "symbol": "EMR",
@@ -4124,7 +4124,7 @@
       "symbol": "9104.T",
       "name": "Mitsui O.S.K. Lines Ltd",
       "weight": 5.11,
-      "day": -1.69
+      "day": -1.77
     },
     {
       "symbol": "1308.HK",
@@ -4136,7 +4136,7 @@
       "symbol": "9107.T",
       "name": "Kawasaki Kisen Kaisha Ltd",
       "weight": 4.9,
-      "day": -2.22
+      "day": -2.35
     },
     {
       "symbol": "0316.HK",
@@ -4434,7 +4434,7 @@
       "symbol": "7203.T",
       "name": "Toyota Motor Corp",
       "weight": 3.52,
-      "day": -0.15
+      "day": -0.06
     },
     {
       "symbol": "QCOM",
@@ -4510,7 +4510,7 @@
       "symbol": "035420.KS",
       "name": "NAVER Corp",
       "weight": 7.94,
-      "day": -3.04
+      "day": -3.22
     },
     {
       "symbol": "RDDT",
@@ -4658,13 +4658,13 @@
       "symbol": "5401.T",
       "name": "Nippon Steel Corp",
       "weight": 5.27,
-      "day": -1.77
+      "day": -1.72
     },
     {
       "symbol": "RIO.AX",
       "name": "Rio Tinto Ltd",
       "weight": 4.34,
-      "day": -3.03
+      "day": -3.24
     },
     {
       "symbol": "TS",
@@ -5092,7 +5092,7 @@
       "symbol": "NST.AX",
       "name": "Northern Star Resources Ltd",
       "weight": 2.98,
-      "day": -4.37
+      "day": -4.53
     },
     {
       "symbol": "RGLD",
@@ -5410,7 +5410,7 @@
       "symbol": "9502.T",
       "name": "Chubu Electric Power Co Inc",
       "weight": 2.87,
-      "day": -0.8
+      "day": -0.68
     },
     {
       "symbol": "VWS.CO",
@@ -5596,7 +5596,7 @@
       "symbol": "6762.T",
       "name": "TDK Corp",
       "weight": 3.8,
-      "day": -4.92
+      "day": -4.48
     },
     {
       "symbol": "01211",
@@ -6286,13 +6286,13 @@
       "symbol": "8001.T",
       "name": "ITOCHU Corp",
       "weight": 3.2,
-      "day": -1.41
+      "day": -1.51
     },
     {
       "symbol": "PDN.AX",
       "name": "Paladin Energy Ltd",
       "weight": 2.86,
-      "day": -5.42
+      "day": -5.83
     },
     {
       "symbol": "ARE.TO",
@@ -6386,7 +6386,7 @@
       "symbol": "LYC.AX",
       "name": "Lynas Rare Earths Ltd",
       "weight": 8.08,
-      "day": -1.99
+      "day": -2.2
     },
     {
       "symbol": "600111.SS",
@@ -6422,7 +6422,7 @@
       "symbol": "ILU.AX",
       "name": "Iluka Resources Ltd",
       "weight": 4.6,
-      "day": -2.4
+      "day": -2.74
     },
     {
       "symbol": "600392.SS",
@@ -6560,37 +6560,37 @@
       "symbol": "CBA.AX",
       "name": "Commonwealth Bank of Australia",
       "weight": 14.0,
-      "day": -1.52
+      "day": -1.42
     },
     {
       "symbol": "BHP.AX",
       "name": "BHP Group Ltd",
       "weight": 13.91,
-      "day": -3.81
+      "day": -3.76
     },
     {
       "symbol": "WBC.AX",
       "name": "Westpac Banking Corp",
       "weight": 6.07,
-      "day": -1.71
+      "day": -1.69
     },
     {
       "symbol": "ANZ.AX",
       "name": "ANZ Group Holdings Ltd",
       "weight": 5.84,
-      "day": -1.93
+      "day": -1.82
     },
     {
       "symbol": "NAB.AX",
       "name": "National Australia Bank Ltd",
       "weight": 5.66,
-      "day": -1.82
+      "day": -1.76
     },
     {
       "symbol": "CSL.AX",
       "name": "CSL Ltd",
       "weight": 4.82,
-      "day": -0.76
+      "day": -0.88
     },
     {
       "symbol": "WES.AX",
@@ -6602,19 +6602,19 @@
       "symbol": "MQG.AX",
       "name": "Macquarie Group Ltd",
       "weight": 4.28,
-      "day": -2.42
+      "day": -2.39
     },
     {
       "symbol": "WDS.AX",
       "name": "Woodside Energy Group Ltd",
       "weight": 2.95,
-      "day": -0.99
+      "day": -1.16
     },
     {
       "symbol": "GMG.AX",
       "name": "Goodman Group",
       "weight": 2.76,
-      "day": -1.92
+      "day": -1.78
     }
   ],
   "THD": [
@@ -7148,7 +7148,7 @@
       "symbol": "068270.KS",
       "name": "Celltrion Inc",
       "weight": 1.7,
-      "day": 0.23
+      "day": -0.23
     },
     {
       "symbol": "055550.KQ",
@@ -7284,13 +7284,13 @@
       "symbol": "8306.T",
       "name": "Mitsubishi UFJ Financial Group Inc",
       "weight": 1.06,
-      "day": -2.17
+      "day": -2.2
     },
     {
       "symbol": "7203.T",
       "name": "Toyota Motor Corp",
       "weight": 0.98,
-      "day": -0.15
+      "day": -0.06
     },
     {
       "symbol": "SAP.DE",
@@ -7552,61 +7552,61 @@
       "symbol": "8306.T",
       "name": "Mitsubishi UFJ Financial Group Inc",
       "weight": 4.4,
-      "day": -2.17
+      "day": -2.2
     },
     {
       "symbol": "7203.T",
       "name": "Toyota Motor Corp",
       "weight": 4.11,
-      "day": -0.15
+      "day": -0.06
     },
     {
       "symbol": "6758.T",
       "name": "Sony Group Corp",
       "weight": 3.3,
-      "day": -0.8
+      "day": -0.7
     },
     {
       "symbol": "6501.T",
       "name": "Hitachi Ltd",
       "weight": 3.09,
-      "day": -3.7
+      "day": -3.61
     },
     {
       "symbol": "6098.T",
       "name": "Recruit Holdings Co Ltd",
       "weight": 2.89,
-      "day": -5.76
+      "day": -5.84
     },
     {
       "symbol": "8316.T",
       "name": "Sumitomo Mitsui Financial Group Inc",
       "weight": 2.84,
-      "day": -2.0
+      "day": -2.06
     },
     {
       "symbol": "6857.T",
       "name": "Advantest Corp",
       "weight": 2.62,
-      "day": -4.89
+      "day": -4.9
     },
     {
       "symbol": "8035.T",
       "name": "Tokyo Electron Ltd",
       "weight": 2.46,
-      "day": -4.3
+      "day": -4.09
     },
     {
       "symbol": "8411.T",
       "name": "Mizuho Financial Group Inc",
       "weight": 2.34,
-      "day": -3.0
+      "day": -3.07
     },
     {
       "symbol": "8058.T",
       "name": "Mitsubishi Corp",
       "weight": 2.06,
-      "day": -1.36
+      "day": -1.38
     }
   ],
   "EWW": [
