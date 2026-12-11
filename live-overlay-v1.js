@@ -56,6 +56,7 @@ export function startLiveOverlay({ symbols, onTicks, onStatus = () => {}, enable
     if (!pending.size) return;
     const batch = pending;
     pending = new Map();
+    console.log('ES', batch.get('ES=F'), 'AAPL', batch.get('AAPL'));
     try { onTicks(batch); } catch (e) { console.warn('live overlay: onTicks failed', e); }
   }, FLUSH_MS);
 
