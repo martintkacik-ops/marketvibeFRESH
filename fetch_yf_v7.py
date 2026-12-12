@@ -257,8 +257,10 @@ def breadth(C, O, H, L, V, sp, nd):
     s50b, s200b = cb.rolling(50).mean(), cb.rolling(200).mean()
     tot = int(r.notna().sum())
     adv, dec = int((r > 0).sum()), int((r < 0).sum())
-    nh = int((cb.iloc[-1] >= cb.rolling(252, min_periods=200).max().iloc[-1]).sum())
-    nl = int((cb.iloc[-1] <= cb.rolling(252, min_periods=200).min().iloc[-1]).sum())
+       hi_now = cb.iloc[-1] >= cb.rolling(252, min_periods=200).max().iloc[-1]
+    lo_now = cb.iloc[-1] <= cb.rolling(252, min_periods=200).min().iloc[-1]
+    HL = {"hi": sorted(hi_now[hi_now].index.tolist()), "lo": sorted(lo_now[lo_now].index.tolist())}
+    nh, nl = len(HL["hi"]), len(HL["lo"])
 
     def split(a, b):
         t = a + b
