@@ -271,7 +271,7 @@ def breadth(C, O, H, L, V, sp, nd):
     BB = [["Advancing", "Declining", num(adv / tot * 100, 1), adv, num(dec / tot * 100, 1), dec, ""],
           ["New High", "New Low", *split(nh, nl), ""],
           ["Above", "Below", *split(a50, b50), "SMA50"], ["Above", "Below", *split(a2, b2), "SMA200"]]
-    return {"S": S, "U": U, "I": I, "BB": BB}
+        return {"S": S, "U": U, "I": I, "BB": BB, "HL": HL}
 
 
 def internals(C, nd):
